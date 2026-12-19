@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema","job","stage","time"],
+  "properties": {
+    "schema":{"const":1},
+    "job":{"type":"string"},
+    "stage":{"enum":["route","picture","preview","final","failure"]},
+    "time":{"type":"number"},
+    "source":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "category":{"type":"string"},
+    "user_feedback":{"type":["string","null"]},
+    "tool":{"type":"string"},
+    "decision":{"type":"object","required":["scene","intent","topic","chosen","actual","skills","candidates","rejected","attempts","recovery"],"properties":{
+      "scene":{"type":"string"},"chosen":{"type":"string"},"actual":{"type":"string"},
+      "skills":{"type":"array"},"candidates":{"type":"array"},"rejected":{"type":"object"},
+      "attempts":{"type":"array"},"recovery":{"type":"boolean"},"aesthetic_approval":{"type":["boolean","null"]}
+    }},
+    "metrics":{"type":"object"},"checks":{"type":"object"},"error":{"type":"string"},"success":{"type":"boolean"},"cached":{"type":"boolean"}
+  },
+  "if":{"properties":{"stage":{"const":"route"}}},"then":{"required":["source","decision"]},
+  "additionalProperties":false
+}

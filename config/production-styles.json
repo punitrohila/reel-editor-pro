@@ -1,0 +1,11 @@
+{
+ "premium-educational":["Concept diagrams","hold for labels","words",2,"cue",66,1.02],
+ "philosophical-minimal":["Preserve expression","retain pauses","phrase",0,"dialogue",61,0.94],
+ "cinematic-documentary":["Location and texture","long takes","phrase",1,"cue",60,0.82],
+ "high-retention":["Front-load premise","short emphasis","words",2,"cue",72,1.08],
+ "podcast":["Speaker continuity","respect handovers","phrase",0,"dialogue",64,1.0],
+ "product-ad":["Product details","feature and benefit","words",2,"cue",68,1.12],
+ "motion-heavy":["Animated explanation","graphic-led","words",3,"cue",70,1.04],
+ "reference-match":["Follow measured profile","reference-guided","phrase",1,"dialogue",64,1.0],
+ "custom-brand":["Brand rules","director-guided","phrase",1,"dialogue",65,1.0]
+}

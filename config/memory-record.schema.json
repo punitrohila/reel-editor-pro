@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Studio memory body v2",
+  "type": "object",
+  "required": [
+    "key",
+    "scope",
+    "brand",
+    "project",
+    "content",
+    "style",
+    "language",
+    "tool",
+    "source",
+    "evidence",
+    "approval",
+    "supersedes",
+    "category",
+    "payload",
+    "confidence"
+  ],
+  "properties": {
+    "key": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "scope": {
+      "enum": [
+        "global",
+        "content",
+        "brand",
+        "project"
+      ]
+    },
+    "brand": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "project": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "content": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "style": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "language": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "tool": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "source": {
+      "enum": [
+        "explicit",
+        "observed",
+        "reported",
+        "inferred",
+        "proposal"
+      ]
+    },
+    "evidence": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "approval": {
+      "enum": [
+        "approved",
+        "rejected",
+        "pending",
+        "observed"
+      ]
+    },
+    "supersedes": {
+      "type": "string",
+      "maxLength": 1600
+    },
+    "category": {
+      "enum": [
+        "preference",
+        "creative",
+        "tool",
+        "error",
+        "brand",
+        "project",
+        "reference",
+        "performance"
+      ]
+    },
+    "payload": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "preference"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "value"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "performance"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "platform",
+              "video_id",
+              "revision",
+              "measured_at"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

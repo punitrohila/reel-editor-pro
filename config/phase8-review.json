@@ -1,0 +1,4 @@
+{"name":"phase8-style-review","jobs":[
+{"id":"educational","job":{"revision":"REPLACE_WITH_PASSED_JOB","style":"premium-educational","platform":"instagram-reels","name":"educational"}},
+{"id":"minimal","job":{"revision":"REPLACE_WITH_PASSED_JOB","style":"philosophical-minimal","platform":"facebook-reels","name":"minimal"}},
+{"id":"energetic","job":{"revision":"REPLACE_WITH_PASSED_JOB","style":"high-retention","platform":"youtube-shorts","script":"roman","accent":"#84EECE","name":"energetic"}}]}

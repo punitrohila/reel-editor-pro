@@ -1,0 +1,5 @@
+{
+  "instagram-reels":{"width":1080,"height":1920,"fps":30,"video":"libx264","audio":"aac","kbps":6000,"audio_kbps":128,"max_seconds":90,"safe_margin_pct":10},
+  "facebook-reels":{"width":1080,"height":1920,"fps":30,"video":"libx264","audio":"aac","kbps":5500,"audio_kbps":128,"max_seconds":90,"safe_margin_pct":10},
+  "youtube-shorts":{"width":1080,"height":1920,"fps":30,"video":"libx264","audio":"aac","kbps":8000,"audio_kbps":192,"max_seconds":180,"safe_margin_pct":10}
+}

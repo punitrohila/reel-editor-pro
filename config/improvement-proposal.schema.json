@@ -1,0 +1,148 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created": {
+      "type": "string",
+      "minLength": 1
+    },
+    "problem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "component": {
+      "type": "string",
+      "minLength": 1
+    },
+    "current_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "benefit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "format": {
+      "const": "studio.improvement.v1"
+    },
+    "category": {
+      "enum": [
+        "rule",
+        "template",
+        "skill",
+        "repository",
+        "upgrade",
+        "workflow",
+        "feedback"
+      ]
+    },
+    "status": {
+      "enum": [
+        "Discovered",
+        "Proposed",
+        "Approved for development",
+        "Implemented in isolation",
+        "Testing",
+        "Passed",
+        "Failed",
+        "Awaiting promotion approval",
+        "Promoted",
+        "Rejected",
+        "Rolled back"
+      ]
+    },
+    "memory_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "test_plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change": {
+      "type": "object"
+    },
+    "baseline": {
+      "type": "object"
+    },
+    "candidate": {
+      "type": "object"
+    },
+    "approvals": {
+      "type": "object"
+    },
+    "files": {
+      "type": "object"
+    },
+    "estimated_cost_usd": {
+      "const": 0
+    },
+    "promotion": {
+      "type": [
+        "null",
+        "object"
+      ]
+    },
+    "rollback": {
+      "type": [
+        "null",
+        "string"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "created",
+    "problem",
+    "component",
+    "current_version",
+    "candidate_version",
+    "benefit",
+    "format",
+    "category",
+    "status",
+    "memory_ids",
+    "evidence",
+    "risks",
+    "dependencies",
+    "test_plan",
+    "change",
+    "baseline",
+    "candidate",
+    "approvals",
+    "files",
+    "estimated_cost_usd",
+    "promotion",
+    "rollback"
+  ],
+  "additionalProperties": false
+}

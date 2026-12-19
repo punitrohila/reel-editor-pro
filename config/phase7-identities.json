@@ -1,0 +1,14 @@
+{
+  "blender.blender": {
+    "Programs/Blender/blender-5.2.3-windows-x64/blender.exe": "e546b2a0d81ae19bd5b306b668733102d91d23db2e2be02d68b7ecbe548af0a1"
+  },
+  "manimcommunity.manim": {
+    "AI-Video-Studio/advanced/venv/Scripts/python.exe": "6c7c53e7d30cc0becd7f2b7917a07e5e8ebf57924f374dc89fa72c000e9043f7",
+    "AI-Video-Studio/advanced/venv/Lib/site-packages/manim-0.19.0.dist-info/METADATA": "68eaa61886fc0054332091523bf061ed947fa3982dbbf5b73b77b2eabae4eee2"
+  },
+  "opencv.opencv": {
+    "AI-Video-Studio/advanced/venv/Scripts/python.exe": "6c7c53e7d30cc0becd7f2b7917a07e5e8ebf57924f374dc89fa72c000e9043f7",
+    "AI-Video-Studio/advanced/venv/Lib/site-packages/opencv_python_headless-4.12.0.88.dist-info/METADATA": "4f1a95a6fc6459732e653b022eb9835da212770a1f32f5bc5a09b2ba776605f9",
+    "AI-Video-Studio/advanced/yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  }
+}

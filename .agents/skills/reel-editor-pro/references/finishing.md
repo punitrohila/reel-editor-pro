@@ -1,0 +1,5 @@
+# Hindi, audio, reference and brand production
+
+Use phrase boundaries from listening and reviewed pauses. Flag uncertain Hindi and mixed terms. Preserve both scripts and source IDs. Apply plain corrections by cue number. Use phrase timing for uncertain alignment. Inspect actual shaped glyphs and wraps. Use speech cleanup and contextual nonmusical sounds only. Compare speech, peak and silence against source.
+
+For authorized reference footage inspect measured palette and candidate cuts, then assess typography, pace, transitions and composition manually. Apply attributes without copying media. Retrieve approved brand settings by exact brand. For a folder enumerate authorized inputs, prepare and direct each separately, then queue passed revisions with unique names and scopes. Check progress and summary and resubmit repaired jobs. For a finish-only revision reuse the passed picture and supply corrected fields. Inspect delivered frames and retain a new receipt. See docs/GUIDE.md under the returned project for settings.

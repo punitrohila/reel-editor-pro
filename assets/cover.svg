@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Reel Editor Pro. Local video editing for Codex.">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#101425"/><stop offset="1" stop-color="#222549"/></linearGradient><pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="1" fill="#ffffff" opacity=".13"/></pattern></defs>
+<rect width="1280" height="420" rx="24" fill="url(#b)"/><rect x="704" width="576" height="420" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif"><g fill="#ceff76"><path d="M62 66h12v32H62zm20-10h12v52H82zm20 6 27 20-27 20z"/><text x="150" y="90" font-size="20" letter-spacing="4" font-weight="bold">CODEX SKILL</text></g>
+<text x="55" y="211" font-weight="bold" font-size="88" letter-spacing="-4" fill="white">Reel Editor <tspan fill="#ceff76">Pro</tspan></text>
+<text x="62" y="272" font-size="30" fill="#d6daee">Direct the edit in plain language.</text><text x="62" y="314" font-size="30" fill="#d6daee">Keep the footage on your PC.</text>
+<g transform="translate(760 70)"><rect width="450" height="280" rx="21" fill="#101426" stroke="#505679" stroke-width="2"/><text x="26" y="41" fill="#d6daee" font-family="monospace" font-size="16" letter-spacing="2">00:00:04.12</text><g fill="#8892b5"><path d="M28 67h394v1H28z"/><path d="M28 59v8m32-6v6m32-6v6m32-6v6m32-8v8m32-6v6m32-6v6m32-6v6m32-8v8m32-6v6m32-6v6m32-6v6m32-8v8" stroke="#8997bb" stroke-width="2"/></g>
+<rect x="28" y="88" width="146" height="58" rx="8" fill="#9b8aff"/><rect x="180" y="88" width="135" height="58" rx="8" fill="#ceff76"/><rect x="321" y="88" width="100" height="58" rx="8" fill="#9b8aff"/>
+<path d="M45 117h95m58 0h89m51 0h59" stroke="#161934" stroke-width="13" stroke-dasharray="3 5" opacity=".6"/>
+<g fill="#56618f"><rect x="28" y="156" width="95" height="34" rx="6"/><rect x="129" y="156" width="116" height="34" rx="6"/><rect x="251" y="156" width="68" height="34" rx="6"/><rect x="325" y="156" width="96" height="34" rx="6"/></g>
+<path d="M28 226h14l6-9 7 17 8-31 8 42 8-35 7 20 8-9 9 5h18l7-8 9 15 7-24 8 33 9-40 7 37 7-21 9 8h14l9-15 8 28 8-22 7 9h24l7-12 8 22 8-32 8 35 8-15 9 2h19l7-18 9 32 7-22 9 8h13l7-13 8 27 7-22 9 8h20" fill="none" stroke="#77dedb" stroke-width="3"/>
+<path d="M231 54h20l-10 13z" fill="white"/><path d="M241 64v192" stroke="white" stroke-width="2"/></g></g></svg>

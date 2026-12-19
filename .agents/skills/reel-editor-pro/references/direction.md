@@ -1,0 +1,5 @@
+# Creative direction, motion and B-roll
+
+Identify audience, intent, hook alternatives and the argument that must survive. Inspect representative frames, gestures and pauses. Record why each removed interval is safe. Use a visible story arc and unique scene concepts derived from this transcript. Review the entire timeline for missed opportunities and compare against source. Preserve expressions and give labels time to read.
+
+Search skills QUERY for each need and read only matching local references. Use templates QUERY for shortlists. Prefer the speaker when expression matters, source photos with provenance for contextual panels, authored HyperFrames for custom motion, checked Opus or Remotion for typed charts, Manim for relationships and CPU Blender for purposeful linked objects. Validate with explain before rendering. Inspect actual attempts, licensing and fallback. Use YuNet only on suitable single-subject shots. Check graphic and caption clearance at entry, peak and exit. A directing-only request ends with a reviewed plan.

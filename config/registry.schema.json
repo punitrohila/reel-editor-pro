@@ -1,0 +1,170 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "repository": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "pin": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "state": {
+            "enum": [
+              "verified",
+              "installed-unverified",
+              "knowledge",
+              "library",
+              "optional",
+              "alternative",
+              "unavailable"
+            ]
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "maxItems": 1000
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "runtime": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "maxItems": 1000
+          },
+          "hardware": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "health": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "adapter": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "timeout_s": {
+            "type": "integer"
+          },
+          "retry_limit": {
+            "type": "integer"
+          },
+          "fallback": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "maxItems": 1000
+          },
+          "measured_runtime_s": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "verified": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "maxItems": 1000
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "formats": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "maxItems": 1000
+          },
+          "quality": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "repository",
+          "pin",
+          "state",
+          "operations",
+          "input_schema",
+          "output_schema",
+          "runtime",
+          "hardware",
+          "health",
+          "license",
+          "adapter",
+          "timeout_s",
+          "retry_limit",
+          "fallback",
+          "measured_runtime_s",
+          "verified",
+          "limitations",
+          "formats",
+          "quality",
+          "cost_usd"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1000
+    }
+  },
+  "required": [
+    "version",
+    "tools"
+  ],
+  "additionalProperties": false
+}

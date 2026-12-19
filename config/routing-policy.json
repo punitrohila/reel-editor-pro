@@ -1,0 +1,33 @@
+{
+  "weights": {
+    "quality": 0.5,
+    "suitability": 0.3,
+    "speed": 0.1,
+    "cost": 0.1
+  },
+  "preference": {
+    "custom": "hyperframes",
+    "template": "remotion",
+    "speaker": "original"
+  },
+  "min_free_mib": 720,
+  "process_tree_mib": 3400,
+  "queue_timeout": 900,
+  "render_timeout": 360,
+  "attempts_per_engine": 1,
+  "budget_usd": 0,
+  "commercial_remotion_eligible": false,
+  "workers": 1,
+  "benchmark_history": null,
+  "advanced_operations": {
+    "linked-rings": "blender.blender",
+    "relationship": "manimcommunity.manim",
+    "network": "manimcommunity.manim",
+    "face-reframe": "opencv.opencv"
+  },
+  "review_operations": {
+    "sound": "ffmpeg",
+    "review": "ffmpeg",
+    "export-request": "ffmpeg"
+  }
+}

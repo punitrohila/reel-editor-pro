@@ -1,0 +1,47 @@
+[
+  {
+    "component": "bar-race",
+    "adapter": "remotion",
+    "usage": "local evaluation",
+    "component_sha256": "5140a76ff95eb1294096bf6baf20a16e5ef67babd38519f6b48612d0baa7b9a7",
+    "tested_props": {
+      "names": [
+        "Amber",
+        "Blue"
+      ],
+      "frames": [
+        {
+          "label": "Round 1",
+          "values": [
+            8,
+            3
+          ]
+        },
+        {
+          "label": "Round 2",
+          "values": [
+            4,
+            9
+          ]
+        }
+      ],
+      "title": "Round totals",
+      "topN": 2,
+      "stepFrames": 14
+    },
+    "proof": {
+      "queue_wait_s": 54.156,
+      "elapsed_s": 39.156,
+      "peak_tree_mib": 2469,
+      "gpu_pct": null,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 45,
+      "decoded": true,
+      "sha256": "02421d40b19de3b934e1bc7760d38e7e4a485a9567b44ce67aed05c7e35ecd02",
+      "cached": false,
+      "engine": "remotion"
+    }
+  }
+]

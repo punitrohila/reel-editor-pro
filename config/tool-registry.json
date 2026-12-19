@@ -1,0 +1,1403 @@
+{
+  "version": 1,
+  "tools": [
+    {
+      "id": "openmontage",
+      "repository": "https://github.com/OpenMontageInc/OpenMontage",
+      "pin": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "state": "verified",
+      "operations": [
+        "picture-edit"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "cuts"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "mp4"
+        ]
+      },
+      "runtime": [
+        "python",
+        "openmontage",
+        "ffmpeg"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "AGPL v3.",
+      "adapter": "openmontage",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": 84.117,
+      "verified": [
+        "picture-edit"
+      ],
+      "limitations": "Python BaseTool pipeline, artifact schemas, faster-whisper wrapper and FFmpeg/Remotion/HyperFrames dispatch cover the most stages. Start with the talking-head definition and explicit FFmpeg runtime. Its default budget and publish stage need project overrides.",
+      "formats": [
+        "cuts",
+        "mp4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "openfilm.openfilm",
+      "repository": "https://github.com/openfilm/openfilm",
+      "pin": "da554f0958bf5fb66f006af530be02cf3a6bd0ec",
+      "state": "optional",
+      "operations": [
+        "Desktop collaborative review through the cut and film plugins"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Desktop collaborative review through the cut and film plugins. Its timeline navigation and export ranges belong to its own project model. Start with preview media and require a round-trip test before accepting edits.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "fireredteam.firered-openstoryline",
+      "repository": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+      "pin": "c9e945215586f45c12a61c1951ee9a8e9c43a027",
+      "state": "alternative",
+      "operations": [
+        "Python agent CLI and FastAPI service dispatch editing nodes"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python agent CLI and FastAPI service dispatch editing nodes. A second agent service duplicates workflow ownership and brings its own model configuration. Evaluate only if the native talking-head workflow fails.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "0xsline.openchatcut",
+      "repository": "https://github.com/0xsline/OpenChatCut",
+      "pin": "0ad177bc45c8784b51e9c54c0266009ad4f910dd",
+      "state": "alternative",
+      "operations": [
+        "Agent CLI, project store and shared transcript-window geometry make a plausible editable desktop alternative"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "AGPL v3.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Agent CLI, project store and shared transcript-window geometry make a plausible editable desktop alternative. Keep its project state and AGPL distribution decision separate from the canonical project.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "makemyclip.editor",
+      "repository": "https://github.com/MakeMyClip/editor",
+      "pin": "42ebd387395f30433e42fe769bf80b1c96f67070",
+      "state": "alternative",
+      "operations": [
+        "Node CLI and MCP expose transcript edits, silence removal and NLE interchange"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Node CLI and MCP expose transcript edits, silence removal and NLE interchange. Candidate for external NLE handoff. Validate rational frame rates, relinking and captions after export.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "openorbitlabs.vedit",
+      "repository": "https://github.com/OpenOrbitLabs/Vedit",
+      "pin": "bffaf134e7a1b63f005cd10200c627e93939d9da",
+      "state": "alternative",
+      "operations": [
+        "Python EDL, FFmpeg rendering and sound effects offer a smaller offline rough-cut fallback"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python EDL, FFmpeg rendering and sound effects offer a smaller offline rough-cut fallback. Bundled brand examples and Filipino/Taglish guidance need independent Hindi evaluation.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "hyperframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "pin": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "state": "verified",
+      "operations": [
+        "custom"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "composition"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "mp4"
+        ]
+      },
+      "runtime": [
+        "node",
+        "chrome",
+        "ffmpeg",
+        "hyperframes"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "Apache 2.0.",
+      "adapter": "hyperframes",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "original"
+      ],
+      "measured_runtime_s": 91.7,
+      "verified": [
+        "custom"
+      ],
+      "limitations": "HTML compositions and a browser render CLI suit kinetic text and animated UI. Reuse OpenMontage’s native HyperFrames path. Pin browser and fonts, then test deterministic frame timing.",
+      "formats": [
+        "composition",
+        "mp4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "manuvegax.motionsmith",
+      "repository": "https://github.com/manuvegax/motionsmith",
+      "pin": "831b461b2cd0c083a0c421d4a2b98f713857114d",
+      "state": "knowledge",
+      "operations": [
+        "Planning, timeline helpers and an export verifier can inform art direction"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Planning, timeline helpers and an export verifier can inform art direction. The companion studio and vision environment duplicate core tooling. Load the relevant reference on demand.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "iart-ai.motion-skills",
+      "repository": "https://github.com/iart-ai/motion-skills",
+      "pin": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "state": "knowledge",
+      "operations": [
+        "The pinned tree is a catalog, showcase and shell verification utilities"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "The pinned tree is a catalog, showcase and shell verification utilities. Actual packs live in separate repositories. Resolve and audit each selected pack before use on Windows.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "iart-ai.b-roll-skills",
+      "repository": "https://github.com/iart-ai/b-roll-skills",
+      "pin": "bcd56742a8a99edaa699a6f7bc5a45922a8ec567",
+      "state": "knowledge",
+      "operations": [
+        "Talking-head skill and timing comparison script distinguish speaker, overlay and full-frame graphics"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Talking-head skill and timing comparison script distinguish speaker, overlay and full-frame graphics. Reuse planning decisions against transcript IDs. Inspect external asset/model steps individually.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "govindusasanka.opus-motion-library",
+      "repository": "https://github.com/GovinduSasanka/opus-motion-library",
+      "pin": "7bde15aa904671fb0a1a06c2d88e7012dbab2069",
+      "state": "library",
+      "operations": [
+        "Parameterized motions and recipes have React/Vite and Remotion examples"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Parameterized motions and recipes have React/Vite and Remotion examples. Adapt one template to brand tokens and safe areas. Check its fonts, asset licenses and renderer version.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "remotion",
+      "repository": "https://github.com/remotion-dev/remotion",
+      "pin": "9441db8f62936046a803792723bfe3dff2d0ab25",
+      "state": "verified",
+      "operations": [
+        "template",
+        "custom"
+      ],
+      "input_schema": {
+        "type": "object",
+        "anyOf": [
+          {
+            "required": [
+              "props"
+            ]
+          },
+          {
+            "required": [
+              "composition"
+            ]
+          }
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "mp4"
+        ]
+      },
+      "runtime": [
+        "node",
+        "chrome",
+        "ffmpeg",
+        "remotion"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "Remotion custom terms.",
+      "adapter": "remotion",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "original"
+      ],
+      "measured_runtime_s": 60.549,
+      "verified": [
+        "template",
+        "custom"
+      ],
+      "limitations": "Local template and custom Canvas rendered. Commercial eligibility requires review. Workload-specific paired trials are in docs/phase4-evidence.json.",
+      "formats": [
+        "props",
+        "mp4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "remotion-dev.skills",
+      "repository": "https://github.com/remotion-dev/skills",
+      "pin": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "state": "knowledge",
+      "operations": [
+        "Remotion caption and best-practice instructions suit scene authoring"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "No standalone root license located. ",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Remotion caption and best-practice instructions suit scene authoring. No standalone root license found in sampled tree. Resolve permission for copying the selected reference before bundling.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "codewithyeasin.everything-videoediting-skill-evs",
+      "repository": "https://github.com/CodeWithYeasin/Everything-VideoEditing-Skill-EVS",
+      "pin": "76ae6636247af4d27e6d196bba0b9e8a6b52a1d6",
+      "state": "knowledge",
+      "operations": [
+        "Agent instructions combine Python render helpers with a nested Remotion project"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Agent instructions combine Python render helpers with a nested Remotion project. Consult recipes without adopting the installer or introducing a second render pipeline.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "playlikeboy.video-studio",
+      "repository": "https://github.com/playlikeboy/video-studio",
+      "pin": "2e7186488f888014b69c17fd8ac7d3bfd6262317",
+      "state": "knowledge",
+      "operations": [
+        "Production and design guidance plus doctor and asset validators"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Production and design guidance plus doctor and asset validators. The Python and JS install workflow duplicates the studio environment. Reuse only reviewed design guidance.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "malenaaza.video-editor-skill",
+      "repository": "https://github.com/malenaaza/video-editor-skill",
+      "pin": "f15f5c1b743e6ce9f1ba35954b761f3cdbc6d364",
+      "state": "knowledge",
+      "operations": [
+        "FFmpeg talking-head workflow includes syncclip and checkexport helpers"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "FFmpeg talking-head workflow includes syncclip and checkexport helpers. Evaluate its synchronization and export checks on fixtures before lifting scripts.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "iamaanahmad.agents-video-editing-skills",
+      "repository": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "pin": "981466bde5d5044d08cb5af391770bfd16f9c4e4",
+      "state": "knowledge",
+      "operations": [
+        "Audio-mixing, captions and platform-export skills offer narrow task references"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Audio-mixing, captions and platform-export skills offer narrow task references. Map export parameters to studio profiles rather than installing the whole collection.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "melvynx.video-agent-skills",
+      "repository": "https://github.com/Melvynx/video-agent-skills",
+      "pin": "a14ea2d00d86cf18e1e4727f4206d6454545a625",
+      "state": "knowledge",
+      "operations": [
+        "Short-editing JS timeline and DSP helpers plus B-roll guidance"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Short-editing JS timeline and DSP helpers plus B-roll guidance. Treat publishing and translation as distinct operations. Never inherit publication behavior from a skill.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "dani-devlop.edit-master-skill",
+      "repository": "https://github.com/Dani-Devlop/edit-master-skill",
+      "pin": "1eaa6f31aa0162ad569d35f1b75119aba894386a",
+      "state": "library",
+      "operations": [
+        "Graphics components and tiered Python render scripts can seed a motion catalog"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Graphics components and tiered Python render scripts can seed a motion catalog. Audit adopted subcomponents separately for source and rights before reuse.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "bartlomiejborzucki.social-video-agent",
+      "repository": "https://github.com/bartlomiejborzucki/social-video-agent",
+      "pin": "be793ec2af5316c7a62bc367d0039b24b880a872",
+      "state": "alternative",
+      "operations": [
+        "Python CLI/MCP plus Remotion target existing recordings and short exports"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python CLI/MCP plus Remotion target existing recordings and short exports. Strong talking-head fallback if OpenMontage fails on Windows. Its agent interface and project state duplicate the foundation.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "ahujasid.mcp-for-blender",
+      "repository": "https://github.com/ahujasid/mcp-for-blender",
+      "pin": "76da658ff1de1aa11549df8dcd4975b192b15a30",
+      "state": "optional",
+      "operations": [
+        "Python MCP server connects to a Blender addon"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "GPL v3.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python MCP server connects to a Blender addon. Project mutation and script execution expand permissions. Prefer a reviewed background scene script before enabling the live bridge.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "blender.blender",
+      "repository": "https://github.com/blender/blender",
+      "pin": "eb4e32303564d1f79ff37fde31472b5ed9fc6621",
+      "state": "verified",
+      "operations": [
+        "linked-rings"
+      ],
+      "input_schema": {
+        "$ref": "advanced-scene.schema.json"
+      },
+      "output_schema": {
+        "required": [
+          "sha256",
+          "decoded",
+          "frames",
+          "width",
+          "height",
+          "runtime_version"
+        ]
+      },
+      "runtime": [
+        "5.2.3",
+        "ffmpeg",
+        "ffprobe"
+      ],
+      "hardware": "CPU, one monitored worker",
+      "health": "Local runtime and decoded qualification receipt",
+      "license": "GPL; bundled components carry individual notices.",
+      "adapter": "advanced_visual.asset",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "original"
+      ],
+      "measured_runtime_s": 28.282,
+      "verified": [
+        "linked-rings"
+      ],
+      "limitations": "Only listed operations qualified on CPU. See docs/GUIDE.md.",
+      "formats": [
+        "argb MOV",
+        "PNG",
+        "blend"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "manimcommunity.manim",
+      "repository": "https://github.com/ManimCommunity/manim",
+      "pin": "637c86fd63af247eee6adde55fb9280a8e2ac422",
+      "state": "verified",
+      "operations": [
+        "relationship",
+        "network"
+      ],
+      "input_schema": {
+        "$ref": "advanced-scene.schema.json"
+      },
+      "output_schema": {
+        "required": [
+          "sha256",
+          "decoded",
+          "frames",
+          "width",
+          "height",
+          "runtime_version"
+        ]
+      },
+      "runtime": [
+        "0.19.0",
+        "ffmpeg",
+        "ffprobe"
+      ],
+      "hardware": "CPU, one monitored worker",
+      "health": "Local runtime and decoded qualification receipt",
+      "license": "MIT.",
+      "adapter": "advanced_visual.asset",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "original"
+      ],
+      "measured_runtime_s": 20.484,
+      "verified": [
+        "relationship",
+        "network"
+      ],
+      "limitations": "Only listed operations qualified on CPU. See docs/GUIDE.md.",
+      "formats": [
+        "MP4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "natrongithub.natron",
+      "repository": "https://github.com/NatronGitHub/Natron",
+      "pin": "6e949ac5be4602b11761a972652d25509c13e164",
+      "state": "optional",
+      "operations": [
+        "Qt/OpenFX node compositor and timeline engine for masks, mattes and multipass work"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "GPL v2.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Qt/OpenFX node compositor and timeline engine for masks, mattes and multipass work. Windows support is documented. Plugins and native deployment add overhead for routine edits.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "dha-aa.ae-motion",
+      "repository": "https://github.com/dha-aa/ae-motion",
+      "pin": "a396e25e7bbb8a26d19f95fd4e0349aefb98a735",
+      "state": "optional",
+      "operations": [
+        "Node MCP and an AE panel provide live animation control"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Node MCP and an AE panel provide live animation control. Requires an installed licensed Adobe host. Use disposable project copies for mutation tests.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "extynt-plugin.extynt",
+      "repository": "https://github.com/extynt-plugin/extynt",
+      "pin": "51017b3ca43073e3b1c27cd43f77a163be0fd3b5",
+      "state": "optional",
+      "operations": [
+        "Panel and sidecar use typed plans, preview and undo for AE changes"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Panel and sidecar use typed plans, preview and undo for AE changes. Candidate when reversible edit review matters. Confirm panel/host version and agent permissions.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "itswenxin.mome-flow",
+      "repository": "https://github.com/itswenxin/mome-flow",
+      "pin": "b52320dcc3af9df14115cd0fb27bb4bf5067e8fc",
+      "state": "knowledge",
+      "operations": [
+        "AE rig and GSAP guidance plus a JS bridge overlap with the other AE integrations"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "AE rig and GSAP guidance plus a JS bridge overlap with the other AE integrations. Retain the creative rigging guidance. Avoid stacking multiple bridges in one host.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "kai217.adobe-after-effects-premiere-mcp",
+      "repository": "https://github.com/kai217/Adobe-after-effects-premiere-mcp",
+      "pin": "391a959274aa0b8df71b412ba9c0d8669e8f5808",
+      "state": "alternative",
+      "operations": [
+        "CEP panel and server span both After Effects and Premiere"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "CEP panel and server span both After Effects and Premiere. Useful for a cross-application handoff. Validate host versions and restrict project/script access.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "comfy-org.comfyui",
+      "repository": "https://github.com/Comfy-Org/ComfyUI",
+      "pin": "501d2bcd01b3fb0ac1720fdf9b9d0a943a97b316",
+      "state": "optional",
+      "operations": [
+        "Python service runs node graphs"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "GPL v3.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python service runs node graphs. OpenMontage already exposes a ComfyUI route. Pin the graph, model and custom node revisions and restrict network access to approved endpoints.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "comfy-org.comfy-skills",
+      "repository": "https://github.com/Comfy-Org/comfy-skills",
+      "pin": "d870a775e9379aa4cd34015b777d6bb022a00b48",
+      "state": "knowledge",
+      "operations": [
+        "Comfy SDK/cloud instructions describe model and workflow operations"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Comfy SDK/cloud instructions describe model and workflow operations. Use local graph references selectively. Cloud jobs and voice workflows require separate authorization.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "wan-video.wan2.2",
+      "repository": "https://github.com/Wan-Video/Wan2.2",
+      "pin": "1ea34ff48f87168174e12956e200b1d908b1c5ff",
+      "state": "unavailable",
+      "operations": [
+        "Wan generation CLI and PyTorch model families need a separate model environment"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Wan generation CLI and PyTorch model families need a separate model environment. The 4 GiB laptop has no demonstrated budget for these checkpoints. Reconsider on approved larger hardware.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "lightricks.ltx-video",
+      "repository": "https://github.com/Lightricks/LTX-Video",
+      "pin": "50f0aef1297574a4b29acbdb874e3a363a6d5f2e",
+      "state": "optional",
+      "operations": [
+        "Standalone LTX v0"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Standalone LTX v0.9 inference is a possible external-worker backend. Its README identifies a newer family. Match exact checkpoint, model license and worker resources before enabling.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "lightricks.comfyui-ltxvideo",
+      "repository": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "pin": "ced6bad92b82f90028e1e1fd5a37527302550fc5",
+      "state": "optional",
+      "operations": [
+        "Custom nodes now target LTX-2 and use its Community License"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "LTX-2 Community License.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Custom nodes now target LTX-2 and use its Community License. They are not a drop-in pairing with the older standalone repo. Check ComfyUI core support before adding nodes.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "ffmpeg",
+      "repository": "https://github.com/FFmpeg/FFmpeg",
+      "pin": "34ea6f715f243890d77e44dbd8f3e8d8887d4fb1",
+      "state": "verified",
+      "operations": [
+        "export",
+        "dialogue-denoise",
+        "duck-authored-bed",
+        "beat-accent-mix",
+        "review-range-export"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "timeline"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "mp4"
+        ]
+      },
+      "runtime": [
+        "ffmpeg",
+        "ffprobe"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "LGPL/GPL varies with build options and external libraries.",
+      "adapter": "ffmpeg",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": 69.053,
+      "verified": [
+        "export",
+        "dialogue-denoise",
+        "duck-authored-bed",
+        "beat-accent-mix",
+        "review-range-export"
+      ],
+      "limitations": "CLI and probe are the local deterministic render and inspection boundary. Existing Windows build passed an H.264/AAC test. Binary license depends on build configuration and linked codecs.",
+      "formats": [
+        "timeline",
+        "mp4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "faster-whisper",
+      "repository": "https://github.com/SYSTRAN/faster-whisper",
+      "pin": "6cb639e70786aea42b9233006ae60eaf07190bdb",
+      "state": "verified",
+      "operations": [
+        "transcribe"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "media"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "words"
+        ]
+      },
+      "runtime": [
+        "python",
+        "ctranslate2",
+        "model.small"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "MIT.",
+      "adapter": "faster-whisper",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": 37.898,
+      "verified": [
+        "transcribe"
+      ],
+      "limitations": "Python WhisperModel streams timed words using CTranslate2. CPU int8 and the cached multilingual small weights are the first ASR trial. Use native OpenMontage wrapper with offline access enforced.",
+      "formats": [
+        "media",
+        "words"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "m-bain.whisperx",
+      "repository": "https://github.com/m-bain/whisperX",
+      "pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "state": "optional",
+      "operations": [
+        "Alignment and diarization add Torch, language-specific models and potentially gated weights"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "BSD 2-Clause.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Alignment and diarization add Torch, language-specific models and potentially gated weights. Test mixed Hindi/English boundaries and speaker labels before promoting over basic word timestamps.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "wyattblue.auto-editor",
+      "repository": "https://github.com/WyattBlue/auto-editor",
+      "pin": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
+      "state": "alternative",
+      "operations": [
+        "Current source is a Nim CLI that proposes cuts from loudness and other signals"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Unlicense.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Current source is a Nim CLI that proposes cuts from loudness and other signals. Consume candidate intervals only. Semantic review must preserve meaningful pauses.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "google-ai-edge.mediapipe",
+      "repository": "https://github.com/google-ai-edge/mediapipe",
+      "pin": "6c5e473160a803e724cf461c0192978ad40bef9e",
+      "state": "optional",
+      "operations": [
+        "Face Landmarker task can drive crop targets from frames or video"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Face Landmarker task can drive crop targets from frames or video. Reuse OpenMontage auto-reframe first. Model assets, wheels and temporal smoothing require validation.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "breakthrough.pyscenedetect",
+      "repository": "https://github.com/Breakthrough/PySceneDetect",
+      "pin": "ef237135a10d0a9573094f218176ff5a792611b8",
+      "state": "optional",
+      "operations": [
+        "ContentDetector and CLI can propose shot boundaries for reference analysis"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "BSD 3-Clause.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "ContentDetector and CLI can propose shot boundaries for reference analysis. Add when scene changes improve cuts. Test false positives on slides and lighting changes.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "opencv.opencv",
+      "repository": "https://github.com/opencv/opencv",
+      "pin": "aaaaf213a5c956d082ee75860f95087c30b5a786",
+      "state": "verified",
+      "operations": [
+        "face-reframe"
+      ],
+      "input_schema": {
+        "$ref": "advanced-scene.schema.json"
+      },
+      "output_schema": {
+        "required": [
+          "sha256",
+          "decoded",
+          "frames",
+          "width",
+          "height",
+          "runtime_version"
+        ]
+      },
+      "runtime": [
+        "4.12.0.88",
+        "ffmpeg",
+        "ffprobe"
+      ],
+      "hardware": "CPU, one monitored worker",
+      "health": "Local runtime and decoded qualification receipt",
+      "license": "Apache 2.0.",
+      "adapter": "advanced_visual.asset",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "original"
+      ],
+      "measured_runtime_s": 32.61,
+      "verified": [
+        "face-reframe"
+      ],
+      "limitations": "Only listed operations qualified on CPU. See docs/GUIDE.md.",
+      "formats": [
+        "MP4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "xiph.rnnoise",
+      "repository": "https://github.com/xiph/rnnoise",
+      "pin": "70f1d256acd4b34a572f999a05c87bf00b67730d",
+      "state": "optional",
+      "operations": [
+        "C frame-based denoiser can clean dialogue"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "BSD-style redistribution terms.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "C frame-based denoiser can clean dialogue. Requires compatible PCM framing and a Windows binary or build. Check whether the existing FFmpeg filter path suffices before compiling.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "librosa.librosa",
+      "repository": "https://github.com/librosa/librosa",
+      "pin": "45d246d7189d913d5bdbc967e68e3820112ee57d",
+      "state": "optional",
+      "operations": [
+        "Python beat and onset analysis can align music cues"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "ISC.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python beat and onset analysis can align music cues. Return timestamps to the timeline. Pin scientific dependencies separately if they conflict with ASR.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "liza-studio.skillmem",
+      "repository": "https://github.com/liza-studio/skillmem",
+      "pin": "950de586fa157672ed025c526a7d9b8cd0e127db",
+      "state": "optional",
+      "operations": [
+        "Python CLI, export and server provide persistent evidence-based skill recall"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python CLI, export and server provide persistent evidence-based skill recall. Compare scope isolation, deletion and approval semantics with SQLite before adding a second memory service.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "rxa3c.chat2skill",
+      "repository": "https://github.com/rxa3c/chat2skill",
+      "pin": "f84a2c04e3982d6fc25f7321edf2fdd87ab3eaab",
+      "state": "unavailable",
+      "operations": [
+        "Conversation mining, API client and maintenance workflow overlap with explicit scoped feedback"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "MIT.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Conversation mining, API client and maintenance workflow overlap with explicit scoped feedback. Whole-chat processing and automatic writes exceed the default data scope.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "viktoraxelsen.memskill",
+      "repository": "https://github.com/ViktorAxelsen/MemSkill",
+      "pin": "f65b797338033f4f9c34822f1810f9c2747e6022",
+      "state": "unavailable",
+      "operations": [
+        "Research training/evaluation loop for learned memory operations"
+      ],
+      "input_schema": {},
+      "output_schema": {},
+      "runtime": [],
+      "hardware": "Not qualified for execution",
+      "health": "not executable",
+      "license": "Apache 2.0.",
+      "adapter": null,
+      "timeout_s": 0,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Research training/evaluation loop for learned memory operations. Its model and dataset requirements do not fit an auditable, lightweight preference store.",
+      "formats": [],
+      "quality": null,
+      "cost_usd": null
+    },
+    {
+      "id": "native-hyperframes",
+      "repository": "https://github.com/OpenMontageInc/OpenMontage",
+      "pin": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "state": "unavailable",
+      "operations": [
+        "custom"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "cuts"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "mp4"
+        ]
+      },
+      "runtime": [
+        "python",
+        "openmontage",
+        "ffmpeg"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "doctor timed out; underlying success=false",
+      "license": "AGPL v3.",
+      "adapter": null,
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [
+        "hyperframes",
+        "original"
+      ],
+      "measured_runtime_s": null,
+      "verified": [],
+      "limitations": "Python BaseTool pipeline, artifact schemas, faster-whisper wrapper and FFmpeg/Remotion/HyperFrames dispatch cover the most stages. Start with the talking-head definition and explicit FFmpeg runtime. Its default budget and publish stage need project overrides.",
+      "formats": [
+        "cuts",
+        "mp4"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    },
+    {
+      "id": "original",
+      "repository": "https://github.com/FFmpeg/FFmpeg",
+      "pin": "34ea6f715f243890d77e44dbd8f3e8d8887d4fb1",
+      "state": "verified",
+      "operations": [
+        "speaker"
+      ],
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "source"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "source_interval"
+        ]
+      },
+      "runtime": [
+        "ffmpeg"
+      ],
+      "hardware": "Windows x64; serialized worker; CPU-compatible path",
+      "health": "probe at job start",
+      "license": "LGPL/GPL varies with build options and external libraries.",
+      "adapter": "original",
+      "timeout_s": 360,
+      "retry_limit": 0,
+      "fallback": [],
+      "measured_runtime_s": null,
+      "verified": [
+        "speaker"
+      ],
+      "limitations": "CLI and probe are the local deterministic render and inspection boundary. Existing Windows build passed an H.264/AAC test. Binary license depends on build configuration and linked codecs.",
+      "formats": [
+        "source media",
+        "interval"
+      ],
+      "quality": null,
+      "cost_usd": 0
+    }
+  ]
+}

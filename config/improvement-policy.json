@@ -1,0 +1,1 @@
+{"post_job":true,"scan_records":100,"proposals_per_job":1,"minimum_independent_jobs":2,"maximum_variations":3,"test_timeout_s":360,"render_workers":1,"automatic_promotion":false}

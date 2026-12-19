@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "purpose": "Audited upstream source snapshots. Runtime packages and models require separate environment locks.",
+  "repositories": [
+    {
+      "repository": "https://github.com/OpenMontageInc/OpenMontage",
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Core integration",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/openfilm/openfilm",
+      "commit": "da554f0958bf5fb66f006af530be02cf3a6bd0ec",
+      "commit_date": "2026-11-30",
+      "release_feed_entry": "https://github.com/openfilm/openfilm/releases/tag/v0.5.2",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+      "commit": "c9e945215586f45c12a61c1951ee9a8e9c43a027",
+      "commit_date": "2026-07-31",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/0xsline/OpenChatCut",
+      "commit": "0ad177bc45c8784b51e9c54c0266009ad4f910dd",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.17",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/MakeMyClip/editor",
+      "commit": "42ebd387395f30433e42fe769bf80b1c96f67070",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/MakeMyClip/editor/releases/tag/v0.6.1",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/OpenOrbitLabs/Vedit",
+      "commit": "bffaf134e7a1b63f005cd10200c627e93939d9da",
+      "commit_date": "2026-11-13",
+      "release_feed_entry": "https://github.com/OpenOrbitLabs/Vedit/releases/tag/v0.2.0",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.8",
+      "disposition": "Optional integration",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/manuvegax/motionsmith",
+      "commit": "831b461b2cd0c083a0c421d4a2b98f713857114d",
+      "commit_date": "2026-11-05",
+      "release_feed_entry": "https://github.com/manuvegax/motionsmith/releases/tag/v1.9.0",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/iart-ai/motion-skills",
+      "commit": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "commit_date": "2026-11-17",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/iart-ai/b-roll-skills",
+      "commit": "bcd56742a8a99edaa699a6f7bc5a45922a8ec567",
+      "commit_date": "2026-11-11",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/GovinduSasanka/opus-motion-library",
+      "commit": "7bde15aa904671fb0a1a06c2d88e7012dbab2069",
+      "commit_date": "2026-11-20",
+      "release_feed_entry": "https://github.com/GovinduSasanka/opus-motion-library/releases/tag/v1.2.0",
+      "disposition": "Reusable template library",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/remotion-dev/remotion",
+      "commit": "9441db8f62936046a803792723bfe3dff2d0ab25",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.548",
+      "disposition": "Optional integration",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/remotion-dev/skills",
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit_date": "2026-11-30",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/CodeWithYeasin/Everything-VideoEditing-Skill-EVS",
+      "commit": "76ae6636247af4d27e6d196bba0b9e8a6b52a1d6",
+      "commit_date": "2026-10-24",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/playlikeboy/video-studio",
+      "commit": "2e7186488f888014b69c17fd8ac7d3bfd6262317",
+      "commit_date": "2026-11-21",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/malenaaza/video-editor-skill",
+      "commit": "f15f5c1b743e6ce9f1ba35954b761f3cdbc6d364",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/malenaaza/video-editor-skill/releases/tag/v2.21.0",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "commit": "981466bde5d5044d08cb5af391770bfd16f9c4e4",
+      "commit_date": "2026-11-23",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Melvynx/video-agent-skills",
+      "commit": "a14ea2d00d86cf18e1e4727f4206d6454545a625",
+      "commit_date": "2026-11-30",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Dani-Devlop/edit-master-skill",
+      "commit": "1eaa6f31aa0162ad569d35f1b75119aba894386a",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/Dani-Devlop/edit-master-skill/releases/tag/v1.0.0",
+      "disposition": "Reusable template library",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/bartlomiejborzucki/social-video-agent",
+      "commit": "be793ec2af5316c7a62bc367d0039b24b880a872",
+      "commit_date": "2026-11-11",
+      "release_feed_entry": "https://github.com/bartlomiejborzucki/social-video-agent/releases/tag/v2.13.1",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/ahujasid/mcp-for-blender",
+      "commit": "76da658ff1de1aa11549df8dcd4975b192b15a30",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/blender/blender",
+      "commit": "eb4e32303564d1f79ff37fde31472b5ed9fc6621",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/blender/blender/releases/tag/v5.2.5",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/ManimCommunity/manim",
+      "commit": "637c86fd63af247eee6adde55fb9280a8e2ac422",
+      "commit_date": "2026-11-30",
+      "release_feed_entry": "https://github.com/ManimCommunity/manim/releases/tag/v0.30.0a1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/NatronGitHub/Natron",
+      "commit": "6e949ac5be4602b11761a972652d25509c13e164",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/NatronGitHub/Natron/releases/tag/natron-weekly",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/dha-aa/ae-motion",
+      "commit": "a396e25e7bbb8a26d19f95fd4e0349aefb98a735",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/dha-aa/ae-motion/releases/tag/v2.28.0",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/extynt-plugin/extynt",
+      "commit": "51017b3ca43073e3b1c27cd43f77a163be0fd3b5",
+      "commit_date": "2026-10-26",
+      "release_feed_entry": "https://github.com/extynt-plugin/extynt/releases/tag/v0.1.0",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/itswenxin/mome-flow",
+      "commit": "b52320dcc3af9df14115cd0fb27bb4bf5067e8fc",
+      "commit_date": "2026-11-18",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/kai217/Adobe-after-effects-premiere-mcp",
+      "commit": "391a959274aa0b8df71b412ba9c0d8669e8f5808",
+      "commit_date": "2026-11-25",
+      "release_feed_entry": "https://github.com/kai217/Adobe-after-effects-premiere-mcp/releases/tag/demo",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Comfy-Org/ComfyUI",
+      "commit": "501d2bcd01b3fb0ac1720fdf9b9d0a943a97b316",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Comfy-Org/comfy-skills",
+      "commit": "d870a775e9379aa4cd34015b777d6bb022a00b48",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Knowledge-only skill",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Wan-Video/Wan2.2",
+      "commit": "1ea34ff48f87168174e12956e200b1d908b1c5ff",
+      "commit_date": "2026-09-21",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Unavailable or unsuitable",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Lightricks/LTX-Video",
+      "commit": "50f0aef1297574a4b29acbdb874e3a363a6d5f2e",
+      "commit_date": "2026-11-02",
+      "release_feed_entry": "https://github.com/Lightricks/LTX-Video/releases/tag/ltx-video-0.9.1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "commit": "ced6bad92b82f90028e1e1fd5a37527302550fc5",
+      "commit_date": "2026-11-12",
+      "release_feed_entry": "https://github.com/Lightricks/ComfyUI-LTXVideo/releases/tag/v1.1.1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/FFmpeg/FFmpeg",
+      "commit": "34ea6f715f243890d77e44dbd8f3e8d8887d4fb1",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/FFmpeg/FFmpeg/releases/tag/n4.4.9",
+      "disposition": "Core integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/SYSTRAN/faster-whisper",
+      "commit": "6cb639e70786aea42b9233006ae60eaf07190bdb",
+      "commit_date": "2026-11-12",
+      "release_feed_entry": "https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1",
+      "disposition": "Core integration",
+      "installed_by_studio": true
+    },
+    {
+      "repository": "https://github.com/m-bain/whisperX",
+      "commit": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "commit_date": "2026-11-21",
+      "release_feed_entry": "https://github.com/m-bain/whisperX/releases/tag/3.8.7rc1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/WyattBlue/auto-editor",
+      "commit": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
+      "commit_date": "2026-11-30",
+      "release_feed_entry": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+      "disposition": "Alternative or fallback engine",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/google-ai-edge/mediapipe",
+      "commit": "6c5e473160a803e724cf461c0192978ad40bef9e",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/google-ai-edge/mediapipe/releases/tag/v1.2.3",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/Breakthrough/PySceneDetect",
+      "commit": "ef237135a10d0a9573094f218176ff5a792611b8",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.3",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/opencv/opencv",
+      "commit": "aaaaf213a5c956d082ee75860f95087c30b5a786",
+      "commit_date": "2026-12-02",
+      "release_feed_entry": "https://github.com/opencv/opencv/releases/tag/5.1.0",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/xiph/rnnoise",
+      "commit": "70f1d256acd4b34a572f999a05c87bf00b67730d",
+      "commit_date": "2025-02-22",
+      "release_feed_entry": "https://github.com/xiph/rnnoise/releases/tag/v0.2",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/librosa/librosa",
+      "commit": "45d246d7189d913d5bdbc967e68e3820112ee57d",
+      "commit_date": "2026-12-01",
+      "release_feed_entry": "https://github.com/librosa/librosa/releases/tag/1.0.1",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/liza-studio/skillmem",
+      "commit": "950de586fa157672ed025c526a7d9b8cd0e127db",
+      "commit_date": "2026-11-08",
+      "release_feed_entry": "https://github.com/liza-studio/skillmem/releases/tag/v0.13.0",
+      "disposition": "Optional integration",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/rxa3c/chat2skill",
+      "commit": "f84a2c04e3982d6fc25f7321edf2fdd87ab3eaab",
+      "commit_date": "2026-08-27",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Redundant",
+      "installed_by_studio": false
+    },
+    {
+      "repository": "https://github.com/ViktorAxelsen/MemSkill",
+      "commit": "f65b797338033f4f9c34822f1810f9c2747e6022",
+      "commit_date": "2026-10-01",
+      "release_feed_entry": "No entries in release feed",
+      "disposition": "Unavailable or unsuitable",
+      "installed_by_studio": false
+    }
+  ],
+  "phase2_runtime": {
+    "python": "3.11.18",
+    "bootstrap_uv": "0.13.12",
+    "ffmpeg_ffprobe_existing": "9.1-full_build-www.gyan.dev",
+    "dependency_lock": "docs/phase2-requirements.lock",
+    "model_snapshot": "536b0662742c02347bc0e980a01041f333bce120",
+    "model": "Systran/faster-whisper-small",
+    "node_required": false
+  },
+  "phase3_runtime": {
+    "node": "22.23.4",
+    "npm_lock": "docs/phase3-package-lock.json",
+    "hyperframes": "0.10.8",
+    "remotion": "4.0.548",
+    "iart_catalog_pack": {
+      "repository": "https://github.com/iart-ai/explainer-video-skills",
+      "commit": "3c13a1bc360c08503f24f9c9a99fda6d3d35de56"
+    }
+  }
+}
