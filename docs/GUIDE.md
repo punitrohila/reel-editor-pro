@@ -57,3 +57,9 @@ The private root is %USERPROFILE%\AppData\Local\AI-Video-Studio. Look in routing
 ~~~powershell
 & $python -B -m unittest discover -s tools -p "test_*.py"
 ~~~
+
+## AI host setup
+
+**Google Antigravity and OpenAI Codex.** The Windows personal installer creates both entries. Open the repository from the intended host after provisioning the local runtime. Ask the agent to read AGENTS.md and the canonical .agents/skills/reel-editor-pro/SKILL.md, then verify doctor and memory status from an unrelated directory. Confirm both resolve the same private studio. Antigravity discovery and a complete known-source editing run were verified on the development machine.
+
+**Claude Code (planned).** Open the repository in Claude Code and ask it to inspect AGENTS.md and the canonical skill. Verify its supported skill installation mechanism and launcher resolution before registering a personal skill. Run doctor and a synthetic editing test. The Claude Code host itself has not yet been qualified.

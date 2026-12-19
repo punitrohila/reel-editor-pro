@@ -2,13 +2,13 @@
 
 # Reel Editor Pro
 
-**A local-first video editing skill for Codex on Windows.** Turn a talking-head recording into a portrait reel with editable captions, a review preview and a record of every cut.
+**A local-first AI video editing skill for Google Antigravity and OpenAI Codex on Windows. Claude Code is a planned compatibility target.** Turn a talking-head recording into a portrait reel with editable captions, a review preview and a record of every cut.
 
-[Get started](#get-started) · [Run the demo](#try-the-caption-engine) · [Setup guide](docs/GUIDE.md) · [Roadmap](docs/ROADMAP.md) · [Report a bug](https://github.com/punitrohila/reel-editor-pro/issues/new)
+[Architecture](#architecture) · [AI hosts](#ai-host-compatibility) · [Get started](#get-started) · [Run the demo](#try-the-caption-engine) · [Setup guide](docs/GUIDE.md) · [Roadmap](docs/ROADMAP.md) · [Report a bug](https://github.com/punitrohila/reel-editor-pro/issues/new)
 
 > “Keep the whole explanation. Add Hindi captions, show the relationship with a diagram, and leave my face visible during the last line.”
 
-Codex reads the brief and directs the edit. Local tools transcribe, render and check the result. Ask for a change by timestamp and keep the previous version.
+Your AI agent reads the brief and directs the edit. Local tools transcribe, render and check the result. Ask for a change by timestamp and keep the previous version.
 
 ## Try the caption engine
 
@@ -33,11 +33,53 @@ git clone https://github.com/punitrohila/reel-editor-pro.git
 cd reel-editor-pro
 ~~~
 
-Open the folder in Codex and paste this request.
+Open the folder in Antigravity or Codex and paste this request. For Claude Code, follow the compatibility notes below and verify the skill before use.
 
 > Read AGENTS.md and docs/GUIDE.md. Inspect this Windows PC, preserve any existing installation, set up the local editing skill and verify it from a different folder. Ask before large downloads, paid APIs or uploads. Show which operations actually passed.
 
 Prefer doing it yourself? Follow the [Windows setup guide](docs/GUIDE.md). The base installer is for a fresh machine. The full edit path also requires the offline speech model. Optional motion engines need separate setup.
+
+
+## Architecture
+
+One master skill coordinates creative direction, specialist skill discovery, deterministic rendering, memory, quality checks and controlled upgrades.
+
+```mermaid
+flowchart TD
+    U["Natural-language editing request"] --> H["Antigravity / Codex / Claude Code (planned)"]
+    H --> M["Reel Editor Pro master skill"]
+    M <--> D["Creative direction and scene planning"]
+    M <--> P["Scoped persistent memory"]
+    M --> S["Specialist skill & template discovery"]
+    D --> R["Intelligent tool router"]
+    S --> R
+    R --> E["Picture editing: OpenMontage"]
+    R --> G["Graphics: HyperFrames / Remotion / Blender / Manim"]
+    R --> C["Speech & captions: faster-whisper / libass"]
+    R --> F["Face analysis: OpenCV / YuNet"]
+    E --> X["Composition & audio: FFmpeg"]
+    G --> X
+    C --> X
+    F --> X
+    X --> Q["Preview, quality checks & job monitoring"]
+    Q --> O["Video export + editable project"]
+    Q --> L["Execution history & scoped feedback"]
+    L --> P
+    L --> I["Improvement proposal → isolated tests → approval"]
+    I -->|"Approved changes or rollback"| R
+```
+
+The router checks operation eligibility and records decisions and fallbacks. Monitoring covers job execution, tool health and quality checks. Improvements require explicit approval after testing.
+
+## AI host compatibility
+
+| Host | Windows beta status |
+| --- | --- |
+| Google Antigravity | Global discovery, startup checks and a known-source editing run verified on the development PC. |
+| OpenAI Codex | Personal skill discovery, startup and known-source editing verified on the development PC. |
+| Claude Code | Portable skill format and planned compatibility target. Host installation and end-to-end execution still require testing. |
+
+All hosts share the same local editing engines and private studio stores when configured correctly. See [host setup](docs/GUIDE.md#ai-host-setup). The project is independent of the host vendors.
 
 ## What you can ask for
 
